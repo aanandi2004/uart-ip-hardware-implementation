@@ -1,0 +1,15 @@
+*.vcd
+*.out
+*.log
+*.jou
+*.str
+*.yosys
+*.blif
+*.json
+*.dot
+
+sim/*
+!sim/.gitkeep
+
+synthesis/*
+!synthesis/.gitkeep
