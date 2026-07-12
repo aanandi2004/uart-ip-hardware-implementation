@@ -39,3 +39,5 @@ tmp/
 __pycache__/
 *.pyc
 venv/
+
+uart_sim
