@@ -1,15 +1,41 @@
+# Simulation
+
 *.vcd
+*.vvp
 *.out
-*.log
-*.jou
-*.str
-*.yosys
-*.blif
-*.json
+
+# GTKWave
+
+*.gtkw
+
+# Yosys
+
 *.dot
+*.json
+*.il
+*.blif
 
-sim/*
-!sim/.gitkeep
+# OpenLane
 
-synthesis/*
-!synthesis/.gitkeep
+runs/
+logs/
+tmp/
+
+# Build
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# Linux
+
+*~
+.DS_Store
+
+# Python
+
+__pycache__/
+*.pyc
+venv/
