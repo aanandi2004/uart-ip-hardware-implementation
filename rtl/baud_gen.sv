@@ -16,7 +16,7 @@ always_ff @(posedge clk or negedge rst)
 begin
     if(!rst)
     begin
-        counter   <= '0;
+        counter   <= '0; // this is self sizing it adds no of 0's automatically as per the counter needed - through max_bud_div
         baud_tick <= 1'b0;
     end
     else
